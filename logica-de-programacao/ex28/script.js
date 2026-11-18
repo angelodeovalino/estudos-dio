@@ -1,0 +1,7 @@
+function enviarEmail(){
+    
+}
+
+function salvarNoBancoDeDados(){
+
+}
