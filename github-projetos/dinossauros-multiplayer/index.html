@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Dinossauros: Última Fuga — 3D</title>
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Import Map do Three.js -->
+  <script type="importmap">
+    {
+      "imports": {
+        "three": "https://unpkg.com/three@0.160.0/build/three.module.js"
+      }
+    }
+  </script>
+</head>
+<body>
+  <div id="game">
+    <div id="canvas-container"></div>
+
+    <div id="hud">
+      <div class="panel"><div class="label">SOBREVIVÊNCIA</div><div class="value" id="time">00:00</div></div>
+      <div class="panel" id="healthBox">
+        <div class="label">BLINDAGEM</div>
+        <div class="value" id="healthText">100%</div>
+        <div id="healthBar"><div id="healthFill"></div></div>
+      </div>
+      <div class="panel"><div class="label">ELIMINADOS</div><div class="value" id="kills">0</div></div>
+    </div>
+
+    <div id="message">Fuja dos dinossauros e sobreviva!</div>
+
+    <div id="mobile">
+      <div class="pad">
+        <span></span><button data-key="w">▲</button><span></span>
+        <button data-key="a">◀</button><button data-key="s">▼</button><button data-key="d">▶</button>
+        <span></span><span></span><span></span>
+      </div>
+      <button id="fire">✹</button>
+    </div>
+
+    <button id="pause">Ⅱ Pausar</button>
+
+    <div id="overlay">
+      <div id="menu">
+        <div class="label">OPERAÇÃO PRÉ-HISTÓRICA 3D</div>
+        <h1>DINOSSAUROS:<br><span>ÚLTIMA FUGA</span></h1>
+        <p>Sobreviva à ilha com seu tanque. Crie uma sala online ou entre usando o PIN de um amigo.</p>
+        <input id="name" maxlength="16" placeholder="Seu nome (opcional)">
+        <button id="create">CRIAR SALA ONLINE</button>
+        <input id="pin" maxlength="6" inputmode="numeric" placeholder="PIN da sala (6 dígitos)">
+        <button id="join">ENTRAR NA SALA</button>
+        <button class="secondary" id="solo">JOGAR OFFLINE</button>
+        <div class="controls">WASD / Setas: mover chassi · Mouse: girar torre · Clique / Espaço: atirar</div>
+        <div id="status">Pronto para jogar.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Firebase SDK -->
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
+  <script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-database-compat.js"></script>
+
+  <!-- Script Principal -->
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
