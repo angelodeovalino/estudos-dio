@@ -1,4 +1,4 @@
-# Repositório de Estudos Geral dos Cursos da DIO
+# DIO Backend Roadmap
 
 Este repositório reúne meus códigos, anotações, exercícios e desafios práticos desenvolvidos durante as formações e bootcamps da **[Digital Innovation One (DIO)](https://www.dio.me/)**, com foco na minha transição e evolução em **Desenvolvimento Backend (Java e .NET)**.
 
